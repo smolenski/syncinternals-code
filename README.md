@@ -5,6 +5,7 @@ Examples from the YouTube channel **SyncInternals**: how synchronization works, 
 | Directory | Video |
 |---|---|
 | [`readers_writers_c++`](readers_writers_c++) | C++ std::shared_mutex: Who Goes First, Readers or Writers? |
+| [`readers_writers_groups`](readers_writers_groups) | Readers-Writers Problem, the Simple Way: One Waiting Room and Tickets |
 
 The code is written for learning. It is short and tested, but it is not a production library.
 
